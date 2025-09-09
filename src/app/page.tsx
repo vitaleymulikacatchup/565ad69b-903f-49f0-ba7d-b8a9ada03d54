@@ -7,6 +7,7 @@ import SocialsAbout from '@/components/sections/layouts/about/SocialsAbout';
 import HowToBuy3D from '@/components/sections/layouts/howtobuy/3DHTB';
 import BigNumberTokenomics from '@/components/sections/layouts/tokenomics/BigNumberTokenomics';
 import FooterLogoEmphasisBackgroundGradient from '@/components/footer/FooterLogoEmphasisBackgroundGradient';
+import { Shield, ArrowRight } from 'lucide-react';
 
 export default function Home() {
   return (
@@ -32,7 +33,7 @@ export default function Home() {
       </div>
 
       <div id="tokenomics" data-section="tokenomics" className="scroll-mt-24">
-        <BigNumberTokenomics title="Tokenomics Overview" description="Explore the PawMemecoin token metrics." kpiItems={[{ value: "1M", description: "Total Supply", longDescription: "Total coins available to market", icon: "LucideIcon" }, { value: "500k", description: "Market Cap", longDescription: "Current market valuation", icon: "LucideIcon" }]} />
+        <BigNumberTokenomics title="Tokenomics Overview" description="Explore the PawMemecoin token metrics." kpiItems={[{ value: "1M", description: "Total Supply", longDescription: "Total coins available to market", icon: Shield }, { value: "500k", description: "Market Cap", longDescription: "Current market valuation", icon: ArrowRight }]} />
       </div>
 
       <div id="footer" data-section="footer" className="scroll-mt-24">
